@@ -189,3 +189,6 @@ fieldset { border: 0; padding: 0; margin: 0; }
 .otra-duda { color: var(--suave); margin: 0 0 14px; }
 
 @media (max-width: 520px) { .foto figcaption { font-size: 12px; left: 8px; bottom: 8px; max-width: calc(100% - 16px); } }
+
+.campo legend .max { white-space: nowrap; font-weight: 400; font-size: 14px; color: var(--suave); margin-left: 6px; }
+.opciones input:disabled + span { opacity: .4; cursor: not-allowed; }

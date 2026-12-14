@@ -13,6 +13,17 @@
     return el ? String(el.value || '').trim() : '';
   }
 
+  function tiposMarcados() {
+    return Array.prototype.slice.call(form.querySelectorAll('input[name=tipo]:checked')).map(function (el) { return el.value; });
+  }
+
+  // «Marcar máximo dos»: al llegar a dos, el resto se desactiva.
+  form.addEventListener('change', function (e) {
+    if (e.target.name !== 'tipo') return;
+    var marcados = tiposMarcados().length;
+    form.querySelectorAll('input[name=tipo]').forEach(function (el) { el.disabled = marcados >= 2 && !el.checked; });
+  });
+
   function marcar(id, mal) {
     var el = document.getElementById(id);
     if (el) el.setAttribute('aria-invalid', mal ? 'true' : 'false');
@@ -41,7 +52,7 @@
       if (f[1] && !primero) primero = f;
     });
     if (primero) return mostrarError(primero[2], primero[0]), false;
-    if (!valor('tipo')) return mostrarError('Elige qué tipo de comercio es.'), false;
+    if (!tiposMarcados().length) return mostrarError('Elige qué tipo de comercio es (máximo dos).'), false;
     if (!form.elements.consentimiento.checked) return mostrarError('Para enviarlo, marca la casilla de privacidad.', 'consentimiento'), false;
     return true;
   }
@@ -74,7 +85,8 @@
       body: JSON.stringify({
         datos: {
           nombre_comercio: valor('nombre_comercio'),
-          tipo: valor('tipo'),
+          tipo: tiposMarcados()[0],
+          tipos: tiposMarcados().slice(0, 2),
           direccion: valor('direccion'),
           persona: valor('persona'),
           telefono: valor('telefono'),

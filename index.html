@@ -127,15 +127,15 @@
             <input type="text" id="nombre_comercio" name="nombre_comercio" required minlength="2" maxlength="80" autocomplete="organization" placeholder="Carnicería Hermanos Ruiz">
           </div>
 
-          <fieldset class="campo">
-            <legend>¿Qué tipo de comercio es?</legend>
+          <fieldset class="campo" id="grupo-tipo">
+            <legend>¿Qué tipo de comercio es? <span class="max">Marcar máximo dos</span></legend>
             <div class="opciones">
-              <label><input type="radio" name="tipo" value="carniceria" required><span>Carnicería</span></label>
-              <label><input type="radio" name="tipo" value="pescaderia"><span>Pescadería</span></label>
-              <label><input type="radio" name="tipo" value="fruteria"><span>Frutería</span></label>
-              <label><input type="radio" name="tipo" value="panaderia"><span>Panadería</span></label>
-              <label><input type="radio" name="tipo" value="pasteleria"><span>Pastelería</span></label>
-              <label><input type="radio" name="tipo" value="otro"><span>Otro</span></label>
+              <label><input type="checkbox" name="tipo" value="carniceria"><span>Carnicería</span></label>
+              <label><input type="checkbox" name="tipo" value="pescaderia"><span>Pescadería</span></label>
+              <label><input type="checkbox" name="tipo" value="fruteria"><span>Frutería</span></label>
+              <label><input type="checkbox" name="tipo" value="panaderia"><span>Panadería</span></label>
+              <label><input type="checkbox" name="tipo" value="pasteleria"><span>Pastelería</span></label>
+              <label><input type="checkbox" name="tipo" value="otro"><span>Otro</span></label>
             </div>
           </fieldset>
 
