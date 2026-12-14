@@ -200,3 +200,5 @@ fieldset { border: 0; padding: 0; margin: 0; }
 /* Icono de marca (el radar): decorativo, nunca sustituye al logo */
 .marca-icono { display: block; height: 56px; width: auto; margin: 0 0 16px; }
 .pie .marca-icono-pie { display: block; height: 38px; width: auto; margin-bottom: 14px; }
+.marca { display: inline-flex; align-items: center; gap: 8px; }
+.marca-icono-cab { height: 26px; width: auto; display: block; }
