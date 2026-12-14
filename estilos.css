@@ -1,0 +1,150 @@
+/* Página de captación de comercios de Chaira. Colores y tipografías de marca (src/constants/theme.ts). */
+@font-face { font-family: 'Chulapa'; src: url('fuentes/Chulapa-Bold.otf') format('opentype'); font-weight: 700; font-display: swap; }
+@font-face { font-family: 'Lato'; src: url('fuentes/Lato_400Regular.ttf') format('truetype'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Lato'; src: url('fuentes/Lato_700Bold.ttf') format('truetype'); font-weight: 700; font-display: swap; }
+
+:root {
+  --cal: #F7F4EB;
+  --superficie: #FFFDF7;
+  --cobalto: #1A365D;
+  --terracota: #B85A3A;
+  --terracota-oscura: #9A4128;
+  --olivo: #5C6B43;
+  --albero: #D4A359;
+  --suave: #5B6678;
+  --borde: #E3DCCB;
+  --radio: 14px;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0; background: var(--cal); color: var(--cobalto);
+  font: 17px/1.55 'Lato', system-ui, sans-serif; -webkit-font-smoothing: antialiased;
+}
+a { color: var(--terracota); }
+img { max-width: 100%; display: block; }
+
+.contenedor { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+
+/* Cabecera: el logo siempre visible arriba a la izquierda */
+.cabecera {
+  position: sticky; top: 0; z-index: 10; background: rgba(247, 244, 235, .94);
+  backdrop-filter: blur(8px); border-bottom: 1px solid var(--borde);
+}
+.cabecera .contenedor { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+.cabecera img { height: 28px; width: auto; }
+.boton {
+  display: inline-block; background: var(--terracota); color: #fff; text-decoration: none; border: 0;
+  font: 700 17px 'Lato', sans-serif; padding: 14px 26px; border-radius: 999px; cursor: pointer;
+  transition: background .15s;
+}
+.boton:hover, .boton:focus-visible { background: var(--terracota-oscura); }
+.boton.pequeno { padding: 9px 18px; font-size: 15px; }
+
+h1, h2, h3 { font-family: 'Chulapa', 'Lato', sans-serif; font-weight: 700; text-transform: uppercase; line-height: 1.08; margin: 0; letter-spacing: .01em; }
+h1 { font-size: clamp(34px, 7.5vw, 60px); }
+h2 { font-size: clamp(26px, 5vw, 38px); }
+h3 { font-size: 21px; }
+
+/* Portada */
+.portada { padding: 48px 0 56px; }
+.portada .contenedor { display: grid; gap: 36px; align-items: center; }
+.sello {
+  display: inline-block; background: var(--olivo); color: #fff; font-weight: 700; font-size: 14px;
+  padding: 6px 14px; border-radius: 999px; margin-bottom: 18px;
+}
+.portada p.entrada { font-size: 19px; color: var(--suave); max-width: 34em; margin: 18px 0 28px; }
+.tiendas { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.tienda { border-radius: var(--radio); overflow: hidden; background: var(--superficie); border: 1px solid var(--borde); }
+.tienda img { aspect-ratio: 4 / 3; object-fit: cover; width: 100%; }
+.tienda span { display: block; padding: 8px 10px; font-weight: 700; font-size: 14px; }
+@media (min-width: 860px) {
+  .portada .contenedor { grid-template-columns: 1.15fr 1fr; }
+  .tiendas { grid-template-columns: 1fr 1fr; }
+  .tienda:first-child { grid-column: span 2; }
+}
+
+/* Filete con estrella de azulejo (nunca detrás de texto) */
+.filete { display: flex; align-items: center; gap: 14px; margin: 0 auto; max-width: 1000px; padding: 0 20px; }
+.filete::before, .filete::after { content: ''; flex: 1; height: 1px; background: var(--albero); opacity: .7; }
+.filete svg { width: 22px; height: 22px; flex: none; }
+
+section.bloque { padding: 56px 0; }
+section.alterno { background: #EEF0E6; }
+.subtitulo { color: var(--suave); margin: 12px 0 30px; max-width: 38em; }
+
+.pasos { display: grid; gap: 16px; counter-reset: paso; }
+@media (min-width: 760px) { .pasos { grid-template-columns: repeat(3, 1fr); } }
+.paso { background: var(--superficie); border: 1px solid var(--borde); border-radius: var(--radio); padding: 22px; }
+.paso::before {
+  counter-increment: paso; content: counter(paso); display: grid; place-items: center;
+  width: 38px; height: 38px; border-radius: 50%; background: var(--cobalto); color: var(--cal);
+  font: 700 18px 'Lato', sans-serif; margin-bottom: 14px;
+}
+.paso p { margin: 8px 0 0; color: var(--suave); }
+
+.dos-columnas { display: grid; gap: 28px; }
+@media (min-width: 860px) { .dos-columnas { grid-template-columns: 1fr 1fr; } }
+.lista { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; }
+.lista li { padding-left: 34px; position: relative; }
+.lista li::before {
+  content: ''; position: absolute; left: 0; top: 4px; width: 20px; height: 20px; border-radius: 50%;
+  background: var(--olivo) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3 3 7-7' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 14px no-repeat;
+}
+.precio {
+  background: var(--superficie); border: 2px solid var(--albero); border-radius: var(--radio); padding: 24px;
+}
+.precio h3 { margin-bottom: 10px; }
+.precio p { margin: 10px 0 0; }
+
+/* Formulario */
+.formulario { background: var(--superficie); border: 1px solid var(--borde); border-radius: 20px; padding: 26px 20px; max-width: 680px; margin: 0 auto; }
+@media (min-width: 600px) { .formulario { padding: 34px; } }
+.campo { margin-bottom: 18px; }
+.campo label, .campo legend { display: block; font-weight: 700; margin-bottom: 6px; }
+.campo .ayuda { font-size: 14px; color: var(--suave); margin: -2px 0 6px; }
+.campo input[type=text], .campo input[type=email], .campo input[type=tel], .campo textarea, .campo select {
+  width: 100%; font: 17px 'Lato', sans-serif; color: var(--cobalto); background: #fff;
+  border: 1.5px solid var(--borde); border-radius: 10px; padding: 12px 14px;
+}
+.campo textarea { min-height: 86px; resize: vertical; }
+.campo input:focus, .campo textarea:focus, .campo select:focus { outline: none; border-color: var(--cobalto); }
+.campo input[aria-invalid=true] { border-color: var(--terracota); }
+fieldset { border: 0; padding: 0; margin: 0; }
+.opciones { display: flex; flex-wrap: wrap; gap: 8px; }
+.opciones label { margin: 0; font-weight: 400; }
+.opciones input { position: absolute; opacity: 0; pointer-events: none; }
+.opciones span {
+  display: inline-block; padding: 9px 16px; border-radius: 999px; border: 1.5px solid var(--borde);
+  background: #fff; cursor: pointer; font-weight: 700; font-size: 15px;
+}
+.opciones input:checked + span { background: var(--cobalto); border-color: var(--cobalto); color: var(--cal); }
+.opciones input:focus-visible + span { outline: 2px solid var(--albero); outline-offset: 2px; }
+.fila-2 { display: grid; gap: 0 14px; }
+@media (min-width: 600px) { .fila-2 { grid-template-columns: 1fr 1fr; } }
+.consentimiento { display: flex; gap: 12px; align-items: flex-start; font-size: 15px; margin: 6px 0 20px; }
+.consentimiento input { width: 22px; height: 22px; margin-top: 2px; flex: none; accent-color: var(--cobalto); }
+.info-legal { font-size: 13px; color: var(--suave); margin: 16px 0 0; }
+.trampa { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.error { color: var(--terracota); font-weight: 700; margin: 0 0 14px; }
+.formulario .boton { width: 100%; font-size: 18px; padding: 16px; }
+.formulario .boton[disabled] { opacity: .6; cursor: wait; }
+.gracias { text-align: center; padding: 20px 0; }
+.gracias p { color: var(--suave); }
+
+/* Preguntas */
+details { background: var(--superficie); border: 1px solid var(--borde); border-radius: var(--radio); padding: 16px 20px; margin-bottom: 10px; }
+summary { font-weight: 700; cursor: pointer; }
+details p { margin: 10px 0 0; color: var(--suave); }
+
+/* Pie */
+.pie { padding: 36px 0 48px; font-size: 14px; color: var(--suave); border-top: 1px solid var(--borde); }
+.pie img { height: 22px; width: auto; margin-bottom: 12px; }
+.pie p { margin: 6px 0; }
+
+/* Página de privacidad */
+.texto-legal { max-width: 760px; padding-top: 36px; padding-bottom: 56px; }
+.texto-legal h1 { font-size: clamp(28px, 6vw, 42px); margin-bottom: 8px; }
+.texto-legal h2 { font-size: 22px; margin: 30px 0 8px; }
+.texto-legal p, .texto-legal li { color: #2C3E5C; }

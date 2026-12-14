@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chaira · Que tus vecin@s sepan qué tienes hoy</title>
+  <meta name="description" content="Chaira pone en el mapa los precios del día de las carnicerías, pescaderías y fruterías de barrio. Empezamos en Chamberí y los primeros comercios entran gratis.">
+  <meta property="og:title" content="Chaira · Tu pizarra, en el móvil de tus vecin@s">
+  <meta property="og:description" content="Haz una foto a tu pizarra y tus vecin@s verán qué tienes hoy y a qué precio. Gratis para los primeros comercios de Chamberí.">
+  <meta property="og:image" content="https://chaira.app/img/icono.png">
+  <meta name="theme-color" content="#F7F4EB">
+  <link rel="icon" href="favicon.png">
+  <link rel="apple-touch-icon" href="img/icono.png">
+  <link rel="preload" href="fuentes/Chulapa-Bold.otf" as="font" type="font/otf" crossorigin>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header class="cabecera">
+    <div class="contenedor">
+      <a href="./" aria-label="Chaira, inicio"><img src="img/logo.png" alt="Chaira" width="120" height="28"></a>
+      <a class="boton pequeno" href="#apuntate">Quiero estar</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="portada">
+      <div class="contenedor">
+        <div>
+          <span class="sello">Empezamos en Chamberí</span>
+          <h1>Que tus vecin@s sepan qué tienes hoy</h1>
+          <p class="entrada">
+            Haz una foto a tu pizarra y Chaira la convierte en precios que tus vecin@s ven en el mapa.
+            Para carnicerías, pescaderías y fruterías de barrio. Los primeros comercios entran gratis.
+          </p>
+          <a class="boton" href="#apuntate">Apuntar mi comercio</a>
+        </div>
+        <div class="tiendas" aria-hidden="true">
+          <div class="tienda"><img src="img/carniceria.jpg" alt="" width="480" height="300"><span>Carnicerías</span></div>
+          <div class="tienda"><img src="img/pescaderia.jpg" alt="" width="480" height="300"><span>Pescaderías</span></div>
+          <div class="tienda"><img src="img/fruteria.jpg" alt="" width="480" height="300"><span>Fruterías</span></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="filete" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><path d="M12 1l2.6 5.2L20 4l-2.2 5.4L23 12l-5.2 2.6L20 20l-5.4-2.2L12 23l-2.6-5.2L4 20l2.2-5.4L1 12l5.2-2.6L4 4l5.4 2.2z" fill="#D4A359"/><circle cx="12" cy="12" r="3.2" fill="#1A365D"/></svg>
+    </div>
+
+    <section class="bloque">
+      <div class="contenedor">
+        <h2>Así de fácil</h2>
+        <p class="subtitulo">No tienes que escribir nada ni aprender un programa. Si sabes hacer una foto con el móvil, sabes usar Chaira.</p>
+        <div class="pasos">
+          <div class="paso">
+            <h3>Foto a tu pizarra</h3>
+            <p>Abres la app y sale la cámara. Vale la pizarra, un cartel o una hoja escrita a mano.</p>
+          </div>
+          <div class="paso">
+            <h3>Revisas y publicas</h3>
+            <p>Chaira lee cada línea: producto, precio y si es por kilo o por unidad. Lo miras y lo publicas con un toque.</p>
+          </div>
+          <div class="paso">
+            <h3>Te encuentran</h3>
+            <p>Tus vecin@s ven tu comercio en el mapa con lo que tienes hoy. Si buscan «rape» o «chuletas», sales tú.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bloque alterno">
+      <div class="contenedor dos-columnas">
+        <div>
+          <h2>Un escaparate, no un ranking</h2>
+          <p class="subtitulo">Chaira no es un comparador de «el más barato». Es para que la gente del barrio sepa que existes y qué tienes hoy.</p>
+          <ul class="lista">
+            <li>Tu ficha con tu horario, tu teléfono y lo que te hace especial.</li>
+            <li>Ves cuántos vecin@s miran tu ficha y te encuentran en el mapa.</li>
+            <li>Puedes guardar ofertas para tus clientes de siempre.</li>
+            <li>Si un día no publicas, no pasa nada: tu comercio sigue en el mapa.</li>
+          </ul>
+        </div>
+        <div class="precio">
+          <h3>¿Cuánto cuesta?</h3>
+          <p><strong>Ahora, nada.</strong> Estamos empezando en Chamberí y los primeros comercios entran gratis.</p>
+          <p>Más adelante habrá una cuota. Te avisaremos con tiempo, y cuando abramos Chaira a todo el mundo tendrás <strong>3 meses más gratis</strong> antes de pagar nada.</p>
+          <p>Sin permanencia: si no te convence, te borramos cuando quieras.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="bloque" id="apuntate">
+      <div class="contenedor">
+        <h2 style="text-align:center">Apunta tu comercio</h2>
+        <p class="subtitulo" style="text-align:center;margin-left:auto;margin-right:auto">Te llamamos o pasamos por tu tienda esta semana para dejarlo todo listo contigo.</p>
+
+        <form class="formulario" id="formulario" novalidate>
+          <div class="campo">
+            <label for="nombre_comercio">Nombre del comercio</label>
+            <input type="text" id="nombre_comercio" name="nombre_comercio" required minlength="2" maxlength="80" autocomplete="organization" placeholder="Carnicería Hermanos Ruiz">
+          </div>
+
+          <fieldset class="campo">
+            <legend>¿Qué tipo de comercio es?</legend>
+            <div class="opciones">
+              <label><input type="radio" name="tipo" value="carniceria" required><span>Carnicería</span></label>
+              <label><input type="radio" name="tipo" value="pescaderia"><span>Pescadería</span></label>
+              <label><input type="radio" name="tipo" value="fruteria"><span>Frutería</span></label>
+              <label><input type="radio" name="tipo" value="otro"><span>Otro</span></label>
+            </div>
+          </fieldset>
+
+          <div class="campo">
+            <label for="direccion">Dirección del local</label>
+            <input type="text" id="direccion" name="direccion" required minlength="4" maxlength="140" autocomplete="street-address" placeholder="Calle de Fuencarral 120">
+          </div>
+
+          <div class="fila-2">
+            <div class="campo">
+              <label for="persona">Tu nombre</label>
+              <input type="text" id="persona" name="persona" required minlength="2" maxlength="80" autocomplete="name" placeholder="Lucía">
+            </div>
+            <div class="campo">
+              <label for="telefono">Móvil</label>
+              <input type="tel" id="telefono" name="telefono" required autocomplete="tel" inputmode="tel" placeholder="600 000 000">
+            </div>
+          </div>
+
+          <div class="campo">
+            <label for="correo">Correo</label>
+            <p class="ayuda">Con este correo entrarás en la app y verás tu ficha ya preparada.</p>
+            <input type="email" id="correo" name="correo" required maxlength="120" autocomplete="email" placeholder="tucomercio@gmail.com">
+          </div>
+
+          <fieldset class="campo">
+            <legend>¿Pones los precios en una pizarra o cartel?</legend>
+            <div class="opciones">
+              <label><input type="radio" name="pizarra" value="si"><span>Sí, cada día</span></label>
+              <label><input type="radio" name="pizarra" value="a_veces"><span>A veces</span></label>
+              <label><input type="radio" name="pizarra" value="no"><span>No</span></label>
+            </div>
+          </fieldset>
+
+          <div class="campo">
+            <label for="como_nos_conocio">¿Cómo nos has conocido? <span style="font-weight:400">(opcional)</span></label>
+            <input type="text" id="como_nos_conocio" name="como_nos_conocio" maxlength="120" placeholder="Pasasteis por la tienda, me lo dijo un vecino…">
+          </div>
+
+          <div class="campo">
+            <label for="comentario">¿Algo que quieras contarnos? <span style="font-weight:400">(opcional)</span></label>
+            <textarea id="comentario" name="comentario" maxlength="500" placeholder="Mejor hora para llamarte, dudas…"></textarea>
+          </div>
+
+          <!-- Campo trampa para robots: las personas no lo ven -->
+          <div class="trampa" aria-hidden="true">
+            <label for="web">No rellenes este campo</label>
+            <input type="text" id="web" name="web" tabindex="-1" autocomplete="off">
+          </div>
+
+          <label class="consentimiento">
+            <input type="checkbox" id="consentimiento" name="consentimiento" required>
+            <span>He leído la <a href="privacidad.html" target="_blank" rel="noopener">política de privacidad</a> y acepto que Chaira use estos datos para contactarme y dar de alta mi comercio.</span>
+          </label>
+
+          <p class="error" id="error" role="alert" hidden></p>
+          <button class="boton" type="submit" id="enviar">Apuntar mi comercio</button>
+
+          <p class="info-legal">
+            Responsable: [RESPONSABLE], en nombre del equipo de Chaira. Finalidad: contactarte para dar de alta tu comercio.
+            Base: tu consentimiento. No cedemos tus datos a nadie. Puedes acceder, corregir o borrar tus datos escribiendo a
+            <a href="mailto:equipo@chaira.app">equipo@chaira.app</a>. Más información en la <a href="privacidad.html">política de privacidad</a>.
+          </p>
+        </form>
+
+        <div class="formulario gracias" id="gracias" hidden tabindex="-1">
+          <h2>¡Gracias!</h2>
+          <p>Ya tenemos tus datos. Te llamaremos esta semana para dejar tu comercio listo en Chaira.</p>
+          <p>Si tienes prisa, escríbenos a <a href="mailto:equipo@chaira.app">equipo@chaira.app</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="bloque alterno">
+      <div class="contenedor" style="max-width:760px">
+        <h2 style="margin-bottom:24px">Preguntas</h2>
+        <details>
+          <summary>No se me da bien la tecnología. ¿Voy a poder?</summary>
+          <p>Sí. Es hacer una foto y pulsar «Publicar». Además, la primera vez lo hacemos contigo en tu tienda.</p>
+        </details>
+        <details>
+          <summary>¿Y si no tengo pizarra?</summary>
+          <p>Vale cualquier cartel o una hoja escrita a mano. También puedes escribir los productos en la app o subir tu lista de precios.</p>
+        </details>
+        <details>
+          <summary>¿Tengo que publicar todos los días?</summary>
+          <p>No es obligatorio. Cuanto más al día esté tu pizarra, más te encontrarán, pero tu comercio sigue en el mapa aunque un día no publiques.</p>
+        </details>
+        <details>
+          <summary>¿Qué ven los vecin@s de mí?</summary>
+          <p>El nombre del comercio, la dirección, el horario, el teléfono si quieres ponerlo y los precios que publiques. Tus datos de contacto personales no se publican.</p>
+        </details>
+        <details>
+          <summary>¿Cuándo empezaréis a cobrar?</summary>
+          <p>Todavía no está decidido. Durante la prueba en Chamberí es gratis, te avisaremos con tiempo antes de cualquier cuota y al abrir Chaira a todo el mundo tendrás 3 meses más sin pagar.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <img src="img/logo.png" alt="Chaira" width="95" height="22">
+      <p>Hecho en Madrid para el comercio de barrio. <a href="mailto:equipo@chaira.app">equipo@chaira.app</a> · <a href="privacidad.html">Privacidad</a></p>
+      <p>Esta página no usa cookies ni herramientas de seguimiento.</p>
+      <p>Tipografía Chulapa: Ayuntamiento de Madrid y sus autores, con licencia CC BY 4.0. Lato: Łukasz Dziedzic, con licencia SIL OFL. Fotos: Pexels.</p>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="formulario.js"></script>
+</body>
+</html>
