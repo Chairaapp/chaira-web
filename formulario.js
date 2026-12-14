@@ -106,7 +106,7 @@
 
     boton.disabled = true;
     boton.textContent = 'Enviando…';
-    fetch(cfg.supabaseUrl + '/rest/v1/rpc/solicitar_alta_comercio', {
+    fetch(cfg.supabaseUrl + '/functions/v1/apuntar-comercio', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', apikey: cfg.supabaseClave },
       body: JSON.stringify({
