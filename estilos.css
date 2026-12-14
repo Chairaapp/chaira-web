@@ -192,3 +192,7 @@ fieldset { border: 0; padding: 0; margin: 0; }
 
 .campo legend .max { white-space: nowrap; font-weight: 400; font-size: 14px; color: var(--suave); margin-left: 6px; }
 .opciones input:disabled + span { opacity: .4; cursor: not-allowed; }
+
+.error-campo { color: #C62828; font-size: 13px; line-height: 1.35; margin: 6px 2px 0; }
+.error-campo[hidden] { display: none; }
+.campo input[aria-invalid=true], .campo textarea[aria-invalid=true] { border-color: #C62828; }

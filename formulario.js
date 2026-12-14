@@ -24,9 +24,23 @@
     form.querySelectorAll('input[name=tipo]').forEach(function (el) { el.disabled = marcados >= 2 && !el.checked; });
   });
 
-  function marcar(id, mal) {
+  // Error pequeño y en rojo justo debajo de la casilla que no está bien.
+  function marcar(id, mal, texto) {
     var el = document.getElementById(id);
-    if (el) el.setAttribute('aria-invalid', mal ? 'true' : 'false');
+    if (!el) return;
+    if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') el.setAttribute('aria-invalid', mal ? 'true' : 'false');
+    var ancla = el.closest('.campo') || el.closest('.consentimiento') || el;
+    var msg = document.getElementById('e-' + id);
+    if (!msg) {
+      msg = document.createElement('p');
+      msg.className = 'error-campo';
+      msg.id = 'e-' + id;
+      msg.setAttribute('role', 'alert');
+      ancla.appendChild(msg);
+      if (ancla.classList.contains('consentimiento')) ancla.parentNode.insertBefore(msg, ancla.nextSibling);
+    }
+    msg.textContent = mal ? texto : '';
+    msg.hidden = !mal;
   }
 
   function mostrarError(texto, id) {
@@ -39,23 +53,36 @@
   function comprobar() {
     var tel = valor('telefono').replace(/[^0-9+]/g, '');
     var correo = valor('correo');
-    var faltan = [
+    var reglas = [
       ['nombre_comercio', valor('nombre_comercio').length < 2, 'Escribe el nombre del comercio.'],
+      ['grupo-tipo', !tiposMarcados().length, 'Elige qué tipo de comercio es (máximo dos).'],
       ['direccion', valor('direccion').length < 4, 'Escribe la dirección del local.'],
       ['persona', valor('persona').length < 2, 'Escribe tu nombre.'],
       ['telefono', !/^\+?[0-9]{9,15}$/.test(tel), 'Revisa el móvil: tiene que tener al menos 9 cifras.'],
-      ['correo', !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(correo), 'Revisa el correo.'],
+      ['correo', !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(correo), 'Revisa el correo: falta la @ o el punto del final.'],
+      ['consentimiento', !form.elements.consentimiento.checked, 'Para enviarlo, marca la casilla de privacidad.'],
     ];
     var primero = null;
-    faltan.forEach(function (f) {
-      marcar(f[0], f[1]);
-      if (f[1] && !primero) primero = f;
+    reglas.forEach(function (r) {
+      marcar(r[0], r[1], r[2]);
+      if (r[1] && !primero) primero = r[0];
     });
-    if (primero) return mostrarError(primero[2], primero[0]), false;
-    if (!tiposMarcados().length) return mostrarError('Elige qué tipo de comercio es (máximo dos).'), false;
-    if (!form.elements.consentimiento.checked) return mostrarError('Para enviarlo, marca la casilla de privacidad.', 'consentimiento'), false;
+    if (primero) {
+      var el = document.getElementById(primero);
+      var foco = el.matches('input,textarea') ? el : el.querySelector('input');
+      if (foco) foco.focus();
+      return false;
+    }
     return true;
   }
+
+  // Al corregir una casilla, su error desaparece.
+  form.addEventListener('input', function (e) {
+    var id = e.target.name === 'tipo' ? 'grupo-tipo' : e.target.id;
+    var msg = document.getElementById('e-' + id);
+    if (msg) { msg.hidden = true; msg.textContent = ''; }
+    if (e.target.setAttribute && e.target.matches('input[type=text],input[type=tel],input[type=email],textarea')) e.target.setAttribute('aria-invalid', 'false');
+  });
 
   function terminar() {
     form.hidden = true;
