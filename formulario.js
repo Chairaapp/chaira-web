@@ -100,3 +100,18 @@
       });
   });
 })();
+
+// Botón flotante del móvil: se esconde en la portada y cuando el formulario ya está a la vista.
+(function () {
+  var boton = document.getElementById('flotante');
+  if (!boton || !('IntersectionObserver' in window)) return;
+  var visibles = new Set();
+  var observador = new IntersectionObserver(function (entradas) {
+    entradas.forEach(function (e) { e.isIntersecting ? visibles.add(e.target) : visibles.delete(e.target); });
+    boton.classList.toggle('oculto', visibles.size > 0);
+  });
+  ['.portada', '#apuntate', '.pie'].forEach(function (sel) {
+    var el = document.querySelector(sel);
+    if (el) observador.observe(el);
+  });
+})();

@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Chaira · Tu comercio, a la vista de todo el barrio</title>
-  <meta name="description" content="Chaira da al comercio de barrio la visibilidad de un gran supermercado: tu escaparate, tus fotos y tus precios del día en el móvil de tus vecin@s. Empezamos en Chamberí y entrar es gratis.">
+  <meta name="description" content="Chaira da al comercio de barrio la voz que hoy solo tienen las grandes cadenas: tu escaparate, tus fotos y tus precios del día en el móvil de la gente de tu barrio. Empezamos en Chamberí.">
   <meta property="og:title" content="Chaira · Tu comercio, a la vista de todo el barrio">
-  <meta property="og:description" content="Tu comercio, a la vista de todo el barrio. Gratis para los primeros comercios de Chamberí.">
+  <meta property="og:description" content="Para que el comercio de barrio tenga la misma voz que un supermercado. Empezamos en Chamberí.">
   <meta property="og:image" content="https://chaira.app/img/icono.png">
-  <meta name="theme-color" content="#F7F4EB">
+  <meta name="theme-color" content="#1A365D">
   <link rel="icon" href="favicon.png">
   <link rel="apple-touch-icon" href="img/icono.png">
   <link rel="preload" href="fuentes/Chulapa-Bold.otf" as="font" type="font/otf" crossorigin>
@@ -18,87 +18,82 @@
   <header class="cabecera">
     <div class="contenedor">
       <a href="./" aria-label="Chaira, inicio"><img src="img/logo.png" alt="Chaira" width="120" height="28"></a>
-      <a class="boton pequeno" href="#apuntate">Quiero estar</a>
+      <nav class="menu" aria-label="Secciones">
+        <a href="#por-que">Por qué</a>
+        <a href="#como">Cómo funciona</a>
+        <a href="#precio">Precio</a>
+      </nav>
+      <a class="boton pequeno" href="#apuntate">Apuntarme</a>
     </div>
   </header>
 
   <main>
     <section class="portada">
       <div class="contenedor">
-        <div>
+        <div class="portada-texto">
           <span class="sello">Empezamos en Chamberí</span>
           <h1>Tu comercio, a la vista de todo el barrio</h1>
-          <p class="entrada">
-            Chaira es una app para que el comercio de barrio enseñe sus productos frescos y sus precios del día
-            con la misma visibilidad que un gran supermercado. Tú decides qué se ve. Entrar ahora es gratis.
-          </p>
-          <a class="boton" href="#apuntate">Apuntar mi comercio</a>
-          <a class="enlace-suave" href="#por-que">Por qué hacemos Chaira</a>
+          <p class="entrada">Chaira pone tu escaparate, tus fotos y tus precios del día en el móvil de la gente que vive a tu alrededor. Con la misma fuerza que un gran supermercado, y contándolo a tu manera.</p>
+          <div class="acciones">
+            <a class="boton " href="#apuntate">Apuntar mi comercio</a>
+            <a class="enlace-claro" href="#por-que">Por qué lo hacemos</a>
+          </div>
         </div>
-        <div class="tiendas" aria-hidden="true">
-          <div class="tienda"><img src="img/carniceria.jpg" alt="" width="480" height="300"><span>Carnicerías</span></div>
-          <div class="tienda"><img src="img/pescaderia.jpg" alt="" width="480" height="300"><span>Pescaderías</span></div>
-          <div class="tienda"><img src="img/fruteria.jpg" alt="" width="480" height="300"><span>Fruterías</span></div>
-          <div class="tienda"><img src="img/panaderia.jpg" alt="" width="480" height="300"><span>Panaderías y pastelerías</span></div>
+        <div class="collage" aria-hidden="true">
+          <figure class="foto f1"><img src="img/carniceria.jpg" alt="" width="480" height="300"><figcaption>Carnicerías</figcaption></figure>
+          <figure class="foto f2"><img src="img/pescaderia.jpg" alt="" width="480" height="300"><figcaption>Pescaderías</figcaption></figure>
+          <figure class="foto f3"><img src="img/fruteria.jpg" alt="" width="480" height="300"><figcaption>Fruterías</figcaption></figure>
+          <figure class="foto f4"><img src="img/panaderia.jpg" alt="" width="480" height="300"><figcaption>Panaderías y pastelerías</figcaption></figure>
+          <div class="pizarra">
+            <strong>Hoy</strong>
+            <span>Chuletas de aguja <b>9,90 €/kg</b></span>
+            <span>Rape <b>18,50 €/kg</b></span>
+            <span>Pan de masa madre <b>3,20 €</b></span>
+          </div>
         </div>
       </div>
     </section>
 
-    <div class="filete" aria-hidden="true">
-      <svg viewBox="0 0 24 24"><path d="M12 1l2.6 5.2L20 4l-2.2 5.4L23 12l-5.2 2.6L20 20l-5.4-2.2L12 23l-2.6-5.2L4 20l2.2-5.4L1 12l5.2-2.6L4 4l5.4 2.2z" fill="#D4A359"/><circle cx="12" cy="12" r="3.2" fill="#1A365D"/></svg>
-    </div>
+    <div class="cinta" aria-hidden="true"><div class="cinta-pista"><span>Carnicerías</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.6 5.2L20 4l-2.2 5.4L23 12l-5.2 2.6L20 20l-5.4-2.2L12 23l-2.6-5.2L4 20l2.2-5.4L1 12l5.2-2.6L4 4l5.4 2.2z"/></svg><span>Pescaderías</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.6 5.2L20 4l-2.2 5.4L23 12l-5.2 2.6L20 20l-5.4-2.2L12 23l-2.6-5.2L4 20l2.2-5.4L1 12l5.2-2.6L4 4l5.4 2.2z"/></svg><span>Fruterías</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.6 5.2L20 4l-2.2 5.4L23 12l-5.2 2.6L20 20l-5.4-2.2L12 23l-2.6-5.2L4 20l2.2-5.4L1 12l5.2-2.6L4 4l5.4 2.2z"/></svg><span>Panaderías</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.6 5.2L20 4l-2.2 5.4L23 12l-5.2 2.6L20 20l-5.4-2.2L12 23l-2.6-5.2L4 20l2.2-5.4L1 12l5.2-2.6L4 4l5.4 2.2z"/></svg><span>Pastelerías</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.6 5.2L20 4l-2.2 5.4L23 12l-5.2 2.6L20 20l-5.4-2.2L12 23l-2.6-5.2L4 20l2.2-5.4L1 12l5.2-2.6L4 4l5.4 2.2z"/></svg><span>Carnicerías</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.6 5.2L20 4l-2.2 5.4L23 12l-5.2 2.6L20 20l-5.4-2.2L12 23l-2.6-5.2L4 20l2.2-5.4L1 12l5.2-2.6L4 4l5.4 2.2z"/></svg><span>Pescaderías</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.6 5.2L20 4l-2.2 5.4L23 12l-5.2 2.6L20 20l-5.4-2.2L12 23l-2.6-5.2L4 20l2.2-5.4L1 12l5.2-2.6L4 4l5.4 2.2z"/></svg><span>Fruterías</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.6 5.2L20 4l-2.2 5.4L23 12l-5.2 2.6L20 20l-5.4-2.2L12 23l-2.6-5.2L4 20l2.2-5.4L1 12l5.2-2.6L4 4l5.4 2.2z"/></svg><span>Panaderías</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.6 5.2L20 4l-2.2 5.4L23 12l-5.2 2.6L20 20l-5.4-2.2L12 23l-2.6-5.2L4 20l2.2-5.4L1 12l5.2-2.6L4 4l5.4 2.2z"/></svg><span>Pastelerías</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.6 5.2L20 4l-2.2 5.4L23 12l-5.2 2.6L20 20l-5.4-2.2L12 23l-2.6-5.2L4 20l2.2-5.4L1 12l5.2-2.6L4 4l5.4 2.2z"/></svg><span>Carnicerías</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.6 5.2L20 4l-2.2 5.4L23 12l-5.2 2.6L20 20l-5.4-2.2L12 23l-2.6-5.2L4 20l2.2-5.4L1 12l5.2-2.6L4 4l5.4 2.2z"/></svg><span>Pescaderías</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.6 5.2L20 4l-2.2 5.4L23 12l-5.2 2.6L20 20l-5.4-2.2L12 23l-2.6-5.2L4 20l2.2-5.4L1 12l5.2-2.6L4 4l5.4 2.2z"/></svg><span>Fruterías</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.6 5.2L20 4l-2.2 5.4L23 12l-5.2 2.6L20 20l-5.4-2.2L12 23l-2.6-5.2L4 20l2.2-5.4L1 12l5.2-2.6L4 4l5.4 2.2z"/></svg><span>Panaderías</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.6 5.2L20 4l-2.2 5.4L23 12l-5.2 2.6L20 20l-5.4-2.2L12 23l-2.6-5.2L4 20l2.2-5.4L1 12l5.2-2.6L4 4l5.4 2.2z"/></svg><span>Pastelerías</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.6 5.2L20 4l-2.2 5.4L23 12l-5.2 2.6L20 20l-5.4-2.2L12 23l-2.6-5.2L4 20l2.2-5.4L1 12l5.2-2.6L4 4l5.4 2.2z"/></svg><span>Carnicerías</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.6 5.2L20 4l-2.2 5.4L23 12l-5.2 2.6L20 20l-5.4-2.2L12 23l-2.6-5.2L4 20l2.2-5.4L1 12l5.2-2.6L4 4l5.4 2.2z"/></svg><span>Pescaderías</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.6 5.2L20 4l-2.2 5.4L23 12l-5.2 2.6L20 20l-5.4-2.2L12 23l-2.6-5.2L4 20l2.2-5.4L1 12l5.2-2.6L4 4l5.4 2.2z"/></svg><span>Fruterías</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.6 5.2L20 4l-2.2 5.4L23 12l-5.2 2.6L20 20l-5.4-2.2L12 23l-2.6-5.2L4 20l2.2-5.4L1 12l5.2-2.6L4 4l5.4 2.2z"/></svg><span>Panaderías</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.6 5.2L20 4l-2.2 5.4L23 12l-5.2 2.6L20 20l-5.4-2.2L12 23l-2.6-5.2L4 20l2.2-5.4L1 12l5.2-2.6L4 4l5.4 2.2z"/></svg><span>Pastelerías</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l2.6 5.2L20 4l-2.2 5.4L23 12l-5.2 2.6L20 20l-5.4-2.2L12 23l-2.6-5.2L4 20l2.2-5.4L1 12l5.2-2.6L4 4l5.4 2.2z"/></svg></div></div>
 
-    <section class="bloque" id="por-que">
-      <div class="contenedor manifiesto">
+    <section class="bloque manifiesto" id="por-que">
+      <div class="contenedor">
         <h2>Por qué hacemos Chaira</h2>
+        <p class="destacado">Detrás de cada mostrador hay alguien que madruga para que el género llegue fresco. Que te conoce, te aparta la mejor pieza y te dice qué está bueno hoy.</p>
         <div class="texto-manifiesto">
-          <p>Es cómodo ir al supermercado de siempre: sabes qué tiene, a qué precio y dónde está. No siempre es porque sea mejor, sino porque puede pagar publicidad y los primeros puestos en los mapas y en los buscadores. El comercio de barrio, que muchas veces tiene mejor producto, se queda sin voz.</p>
-          <p>Chaira nace para igualar eso. Para que la gente pueda elegir con la misma información, y para que tu comercio hable por sí mismo: con tu mensaje, tus fotos y los productos que tú quieras enseñar en tu escaparate.</p>
-          <p>Creemos en este proyecto, y también lo hacemos por los comercios y por la gente: para que el comercio de Madrid siga vivo y no se lo coman las grandes superficies.</p>
+          <p>Pero ir al supermercado es cómodo: sabes qué tiene, a qué precio y dónde está. No porque lo haga mejor, sino porque puede pagar anuncios y los primeros puestos en los mapas y en los buscadores. Y así, sin hacer ruido, las persianas del barrio se van bajando.</p>
+          <p>Chaira nace para que eso no pase. Para que tu comercio tenga la misma voz que una gran cadena: tu mensaje, tus fotos y los productos que tú quieras enseñar. Y para que la gente pueda elegir de igual a igual.</p>
         </div>
+        <p class="remate">Lo hacemos por ti, por tu barrio y por un Madrid con las persianas subidas.</p>
         <div class="pilares">
-          <div class="pilar">
-            <h3>Hablas tú</h3>
-            <p>Tu mensaje, tu historia, tus fotos y tu escaparate. Nadie elige por ti lo que se ve de tu comercio.</p>
-          </div>
-          <div class="pilar">
-            <h3>En igualdad</h3>
-            <p>No es un ranking de «el más barato». Estar en Chaira no depende de pagar, y lo que es publicidad siempre se marca como «Patrocinado».</p>
-          </div>
-          <div class="pilar">
-            <h3>Parte del proyecto</h3>
-            <p>Empezamos contigo, en Chamberí. Lo que nos digas cambia la app. No venimos a venderte nada.</p>
-          </div>
+          <div class="pilar p1"><h3>Hablas tú</h3><p>Tu historia, tus fotos y tu escaparate. Nadie elige por ti lo que se ve de tu comercio.</p></div>
+          <div class="pilar p2"><h3>De igual a igual</h3><p>No es un ranking de «el más barato». Estar en Chaira no depende de pagar, y la publicidad siempre se marca como «Patrocinado».</p></div>
+          <div class="pilar p3"><h3>Parte del proyecto</h3><p>Empezamos contigo, en Chamberí. Lo que nos digas cambia la app. No venimos a venderte nada.</p></div>
         </div>
+        <div class="centrado"><a class="boton " href="#apuntate">Quiero formar parte</a></div>
       </div>
     </section>
 
-    <section class="bloque alterno">
+    <div class="azulejos" aria-hidden="true"></div>
+
+    <section class="bloque pasos-bloque" id="como">
       <div class="contenedor">
         <h2>Así de fácil</h2>
-        <p class="subtitulo">No tienes que escribir nada ni aprender un programa. Si sabes hacer una foto con el móvil, sabes usar Chaira.</p>
-        <div class="pasos">
-          <div class="paso">
-            <h3>Foto a tu pizarra</h3>
-            <p>Abres la app y sale la cámara. Vale la pizarra, un cartel o una hoja escrita a mano.</p>
-          </div>
-          <div class="paso">
-            <h3>Revisas y publicas</h3>
-            <p>Chaira lee cada línea: producto, precio y si es por kilo o por unidad. Lo miras y lo publicas con un toque.</p>
-          </div>
-          <div class="paso">
-            <h3>Te encuentran</h3>
-            <p>Tus vecin@s ven tu comercio en el mapa con lo que tienes hoy. Si buscan «rape» o «chuletas», sales tú.</p>
-          </div>
-        </div>
+        <p class="subtitulo">Si sabes hacer una foto con el móvil, sabes usar Chaira. Y la primera vez lo hacemos contigo en tu tienda.</p>
+        <ol class="pasos">
+          <li><span class="num">1</span><h3>Foto a tu pizarra</h3><p>Abres la app y sale la cámara. Vale la pizarra, un cartel o una hoja escrita a mano.</p></li>
+          <li><span class="num">2</span><h3>Revisas y publicas</h3><p>Chaira lee cada línea: producto, precio y si es por kilo o por unidad. Lo miras y lo publicas con un toque.</p></li>
+          <li><span class="num">3</span><h3>Te encuentran</h3><p>La gente del barrio ve tu comercio en el mapa con lo que tienes hoy. Si buscan «rape» o «barra de pan», sales tú.</p></li>
+        </ol>
+        <div class="centrado"><a class="boton claro" href="#apuntate">Apuntar mi comercio</a></div>
       </div>
     </section>
 
-    <section class="bloque">
+    <section class="bloque" id="precio">
       <div class="contenedor dos-columnas">
         <div>
           <h2>Tu escaparate en Chaira</h2>
-          <p class="subtitulo">Todo lo que la gente del barrio necesita para saber que existes y qué tienes hoy.</p>
+          <p class="subtitulo">Todo lo que tu barrio necesita para saber que existes y qué tienes hoy.</p>
           <ul class="lista">
             <li>Tu ficha con tu mensaje, tu horario, tu teléfono y lo que te hace especial.</li>
             <li>Eliges tus fotos y qué productos salen en tu escaparate.</li>
@@ -107,25 +102,25 @@
             <li>Si quieres, una forma sencilla de anunciarte dentro de la app. Nunca es obligatoria.</li>
             <li>Si un día no publicas, no pasa nada: tu comercio sigue en el mapa.</li>
           </ul>
+          <a class="boton " href="#apuntate">Apuntar mi comercio</a>
         </div>
         <div class="precio">
           <h3>Cuentas claras</h3>
           <ol class="tramos">
-            <li><strong>Ahora, gratis.</strong> Mientras dure la prueba en Chamberí.</li>
-            <li><strong>3 meses más gratis</strong> cuando abramos Chaira a todo el mundo. Es nuestra inversión en ti.</li>
-            <li><strong>Después, unos 5 € al mes.</strong> Lo justo para cubrir costes, como los servidores o la lectura de tu pizarra, y seguir mejorando la app.</li>
+            <li><strong>Ahora, gratis.</strong> Mientras preparamos el lanzamiento con los primeros comercios de Chamberí.</li>
+            <li><strong>3 meses gratis</strong> desde que la app salga para todo el mundo. Es nuestra inversión en ti.</li>
+            <li><strong>Después, una cuota pequeña:</strong> unos 5 € al mes, lo justo para cubrir costes y seguir mejorando la app.</li>
           </ol>
-          <p><strong>¿Y cómo ganamos dinero?</strong> Con publicidad dentro de la app: comercios y proveedores que quieran promocionarse. Es opcional, y tu ficha y tu pizarra salen igual pagues o no.</p>
-          <p>Sin permanencia ni letra pequeña: si no te convence, te borramos cuando quieras.</p>
+          <p><strong>¿Y cómo ganamos dinero?</strong> Con publicidad dentro de la app, de comercios y proveedores que quieran promocionarse. Es opcional: tu ficha y tu pizarra salen igual pagues o no.</p>
+          <p>Sin permanencia ni letra pequeña. Si no te convence, te borramos cuando quieras.</p>
         </div>
       </div>
     </section>
 
-    <section class="bloque" id="apuntate">
+    <section class="bloque alta" id="apuntate">
       <div class="contenedor">
-        <h2 style="text-align:center">Apunta tu comercio</h2>
-        <p class="subtitulo" style="text-align:center;margin-left:auto;margin-right:auto">Te llamamos o pasamos por tu tienda esta semana para dejarlo todo listo contigo.</p>
-
+        <h2>Apunta tu comercio</h2>
+        <p class="subtitulo">Te llamamos o pasamos por tu tienda esta semana para dejarlo todo listo contigo.</p>
         <form class="formulario" id="formulario" novalidate>
           <div class="campo">
             <label for="nombre_comercio">Nombre del comercio</label>
@@ -213,49 +208,31 @@
       </div>
     </section>
 
-    <section class="bloque alterno">
-      <div class="contenedor" style="max-width:760px">
-        <h2 style="margin-bottom:24px">Preguntas</h2>
-        <details>
-          <summary>No se me da bien la tecnología. ¿Voy a poder?</summary>
-          <p>Sí. Es hacer una foto y pulsar «Publicar». Además, la primera vez lo hacemos contigo en tu tienda.</p>
-        </details>
-        <details>
-          <summary>¿Y si no tengo pizarra?</summary>
-          <p>Vale cualquier cartel o una hoja escrita a mano. También puedes escribir los productos en la app o subir tu lista de precios.</p>
-        </details>
-        <details>
-          <summary>¿Tengo que publicar todos los días?</summary>
-          <p>No es obligatorio. Cuanto más al día esté tu pizarra, más te encontrarán, pero tu comercio sigue en el mapa aunque un día no publiques.</p>
-        </details>
-        <details>
-          <summary>¿Qué ven los vecin@s de mí?</summary>
-          <p>El nombre del comercio, la dirección, el horario, el teléfono si quieres ponerlo, tus fotos y los precios que publiques. Tus datos de contacto personales no se publican.</p>
-        </details>
-        <details>
-          <summary>¿Cuándo empezaréis a cobrar?</summary>
-          <p>Durante la prueba en Chamberí es gratis. Cuando abramos Chaira a todo el mundo tendrás 3 meses más sin pagar, y después unos 5 € al mes. Te avisaremos con tiempo antes del primer cobro y nunca te cobraremos sin que lo aceptes.</p>
-        </details>
-        <details>
-          <summary>¿Dónde está la trampa?</summary>
-          <p>No la hay. Los 5 € cubren lo que nos cuesta tenerte en la app. Nuestro negocio es la publicidad opcional dentro de Chaira, y solo funciona si hay muchos comercios contentos y mucha gente usándola.</p>
-        </details>
-        <details>
-          <summary>¿Por qué empezáis por Chamberí?</summary>
-          <p>Preferimos llenar bien un barrio antes de crecer, para que la gente encuentre de verdad comercios cerca. Y lo hacemos en persona: pasamos por tu tienda y lo dejamos todo listo contigo.</p>
-        </details>
+    <section class="bloque preguntas">
+      <div class="contenedor estrecho">
+        <h2>Preguntas</h2>
+        <details><summary>No se me da bien la tecnología. ¿Voy a poder?</summary><p>Sí. Es hacer una foto y pulsar «Publicar». Además, la primera vez lo hacemos contigo en tu tienda.</p></details>
+        <details><summary>¿Y si no tengo pizarra?</summary><p>Vale cualquier cartel o una hoja escrita a mano. También puedes escribir los productos en la app o subir tu lista de precios.</p></details>
+        <details><summary>¿Tengo que publicar todos los días?</summary><p>No es obligatorio. Cuanto más al día esté tu pizarra, más te encontrarán, pero tu comercio sigue en el mapa aunque un día no publiques.</p></details>
+        <details><summary>¿Qué se ve de mi comercio?</summary><p>El nombre, la dirección, el horario, el teléfono si quieres ponerlo, tus fotos y los precios que publiques. Tus datos de contacto personales no se publican.</p></details>
+        <details><summary>¿Cuándo empezaréis a cobrar?</summary><p>Ahora es gratis. Cuando la app salga para todo el mundo tendrás 3 meses más sin pagar, y después una cuota pequeña, de unos 5 € al mes. Te avisaremos con tiempo y nunca te cobraremos sin que lo aceptes.</p></details>
+        <details><summary>¿Dónde está la trampa?</summary><p>No la hay. La cuota cubre lo que cuesta tenerte en la app. Nuestro negocio es la publicidad opcional dentro de Chaira, y solo funciona si hay muchos comercios contentos y mucha gente usándola.</p></details>
+        <details><summary>¿Por qué empezáis por Chamberí?</summary><p>Preferimos llenar bien un barrio antes de crecer, para que la gente encuentre de verdad comercios cerca. Y lo hacemos en persona: pasamos por tu tienda y lo dejamos todo listo contigo.</p></details>
+        <div class="centrado"><a class="boton " href="#apuntate">Apuntar mi comercio</a></div>
       </div>
     </section>
   </main>
 
   <footer class="pie">
     <div class="contenedor">
-      <img src="img/logo.png" alt="Chaira" width="95" height="22">
-      <p>Hecho en Madrid para el comercio de barrio. <a href="mailto:equipo@chaira.app">equipo@chaira.app</a> · <a href="privacidad.html">Privacidad</a></p>
-      <p>Esta página no usa cookies ni herramientas de seguimiento.</p>
-      <p>Tipografía Chulapa: Ayuntamiento de Madrid y sus autores, con licencia CC BY 4.0. Lato: Łukasz Dziedzic, con licencia SIL OFL. Fotos: Pexels.</p>
+      <img src="img/logo-cal.png" alt="Chaira" width="110" height="26">
+      <p class="lema">Hecho en Madrid, por y para el comercio de barrio.</p>
+      <p><a href="mailto:equipo@chaira.app">equipo@chaira.app</a> · <a href="privacidad.html">Privacidad</a> · Esta página no usa cookies ni herramientas de seguimiento.</p>
+      <p class="creditos">Tipografía Chulapa: Ayuntamiento de Madrid y sus autores, con licencia CC BY 4.0. Lato: Łukasz Dziedzic, con licencia SIL OFL. Fotos: Pexels.</p>
     </div>
   </footer>
+
+  <a class="boton flotante" id="flotante" href="#apuntate">Apuntar mi comercio</a>
 
   <script src="config.js"></script>
   <script src="formulario.js"></script>
