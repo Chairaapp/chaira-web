@@ -55,14 +55,14 @@ h3 { font-size: 21px; }
   padding: 6px 14px; border-radius: 999px; margin-bottom: 18px;
 }
 .portada p.entrada { font-size: 19px; color: var(--suave); max-width: 34em; margin: 18px 0 28px; }
-.tiendas { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.tiendas { display: grid; gap: 10px; }
 .tienda { border-radius: var(--radio); overflow: hidden; background: var(--superficie); border: 1px solid var(--borde); }
 .tienda img { aspect-ratio: 4 / 3; object-fit: cover; width: 100%; }
 .tienda span { display: block; padding: 8px 10px; font-weight: 700; font-size: 14px; }
+@media (max-width: 859px) { .tiendas { grid-template-columns: 1fr 1fr; } }
 @media (min-width: 860px) {
   .portada .contenedor { grid-template-columns: 1.15fr 1fr; }
   .tiendas { grid-template-columns: 1fr 1fr; }
-  .tienda:first-child { grid-column: span 2; }
 }
 
 /* Filete con estrella de azulejo (nunca detrás de texto) */
@@ -148,3 +148,15 @@ details p { margin: 10px 0 0; color: var(--suave); }
 .texto-legal h1 { font-size: clamp(28px, 6vw, 42px); margin-bottom: 8px; }
 .texto-legal h2 { font-size: 22px; margin: 30px 0 8px; }
 .texto-legal p, .texto-legal li { color: #2C3E5C; }
+
+/* Manifiesto y precio por tramos */
+.enlace-suave { display: inline-block; margin-left: 18px; font-weight: 700; color: var(--cobalto); }
+.manifiesto { max-width: 900px; }
+.texto-manifiesto { font-size: 19px; margin: 18px 0 30px; }
+.texto-manifiesto p { margin: 0 0 14px; }
+.pilares { display: grid; gap: 14px; }
+@media (min-width: 760px) { .pilares { grid-template-columns: repeat(3, 1fr); } }
+.pilar { border-top: 3px solid var(--albero); padding-top: 14px; }
+.pilar p { margin: 6px 0 0; color: var(--suave); }
+.tramos { margin: 0 0 14px; padding-left: 22px; display: grid; gap: 10px; }
+.tramos li::marker { color: var(--terracota); font-weight: 700; }
