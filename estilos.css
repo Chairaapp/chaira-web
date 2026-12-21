@@ -11,7 +11,7 @@
 * { box-sizing: border-box; min-width: 0; }
 html { scroll-behavior: smooth; scroll-padding-top: 76px; }
 body { margin: 0; background: var(--cal); color: var(--cobalto); font: 17px/1.6 'Lato', system-ui, sans-serif; -webkit-font-smoothing: antialiased; overflow-x: clip; }
-a { color: var(--terracota); }
+a { color: var(--terracota-oscura); }
 img { max-width: 100%; display: block; }
 .contenedor { max-width: 1160px; margin: 0 auto; padding: 0 20px; }
 .estrecho { max-width: 780px; }
@@ -156,7 +156,7 @@ details p { margin: 10px 0 0; color: var(--suave); }
   border: 1.5px solid var(--borde); border-radius: 10px; padding: 12px 14px;
 }
 .campo textarea { min-height: 86px; resize: vertical; }
-.campo input:focus, .campo textarea:focus, .campo select:focus { outline: none; border-color: var(--cobalto); }
+.campo input:focus, .campo textarea:focus, .campo select:focus { outline: 3px solid var(--albero); outline-offset: 2px; border-color: var(--cobalto); }
 .campo input[aria-invalid=true] { border-color: var(--terracota); }
 fieldset { border: 0; padding: 0; margin: 0; }
 .opciones { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -174,7 +174,7 @@ fieldset { border: 0; padding: 0; margin: 0; }
 .consentimiento input { width: 22px; height: 22px; margin-top: 2px; flex: none; accent-color: var(--cobalto); }
 .info-legal { font-size: 13px; color: var(--suave); margin: 16px 0 0; }
 .trampa { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
-.error { color: var(--terracota); font-weight: 700; margin: 0 0 14px; }
+.error { color: var(--terracota-oscura); font-weight: 700; margin: 0 0 14px; }
 .formulario .boton { width: 100%; font-size: 18px; padding: 16px; }
 .formulario .boton[disabled] { opacity: .6; cursor: wait; }
 .gracias { text-align: center; padding: 20px 0; }
@@ -204,3 +204,8 @@ fieldset { border: 0; padding: 0; margin: 0; }
 .marca-icono-cab { height: 26px; width: auto; display: block; }
 
 .portada .claim { font-family: 'Chulapa', sans-serif; text-transform: uppercase; font-size: 22px; letter-spacing: .02em; color: var(--albero); margin: 0 0 14px; }
+
+/* Accesibilidad: foco visible con teclado en todos los enlaces y botones, y enlace para saltar al contenido. */
+a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid var(--albero); outline-offset: 3px; border-radius: 4px; }
+.saltar { position: absolute; left: 8px; top: -60px; z-index: 100; background: var(--cobalto); color: #fff; padding: 10px 16px; border-radius: 8px; }
+.saltar:focus { top: 8px; }

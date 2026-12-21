@@ -24,6 +24,7 @@
   <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
   <header class="cabecera">
     <div class="contenedor">
       <a class="marca" href="./" aria-label="Chaira, inicio"><img src="img/logo.png" alt="Chaira" width="120" height="28"><img class="marca-icono-cab" src="img/simbolo-azul.png" alt="" height="26" aria-hidden="true"></a>
@@ -36,7 +37,7 @@
     </div>
   </header>
 
-  <main>
+  <main id="contenido" tabindex="-1">
     <section class="portada">
       <div class="contenedor">
         <div class="portada-texto">
@@ -198,14 +199,14 @@
 
           <label class="consentimiento">
             <input type="checkbox" id="consentimiento" name="consentimiento" required>
-            <span>He leído la <a href="privacidad.html" target="_blank" rel="noopener">política de privacidad</a> y acepto que Chaira use estos datos para contactarme y dar de alta mi comercio.</span>
+            <span>He leído la <a href="privacidad.html" target="_blank" rel="noopener">política de privacidad</a> y los <a href="terminos.html" target="_blank" rel="noopener">términos de uso</a>, y acepto que Chaira use estos datos para contactarme, dar de alta mi comercio y avisarme por correo cuando la app esté lista.</span>
           </label>
 
           <p class="error" id="error" role="alert" hidden></p>
           <button class="boton" type="submit" id="enviar">Apuntar mi comercio</button>
 
           <p class="info-legal">
-            Responsable: Pablo Borrego y Jaime Serrano, del equipo de Chaira. Finalidad: contactarte para dar de alta tu comercio.
+            Responsable: Pablo Borrego y Jaime Serrano, del equipo de Chaira. Finalidad: contactarte para dar de alta tu comercio y avisarte por correo cuando la app esté lista (cada correo trae un enlace para darte de baja).
             Base: tu consentimiento. No cedemos tus datos a nadie. Puedes acceder, corregir o borrar tus datos escribiendo a
             <a href="mailto:equipo@chaira.app">equipo@chaira.app</a>. Más información en la <a href="privacidad.html">política de privacidad</a>.
           </p>
@@ -240,7 +241,7 @@
       <img src="img/logo-cal.png" alt="Chaira" width="110" height="26">
       <p class="lema">El escaparate del comercio de barrio</p>
       <p>Hecho en Madrid, por y para el comercio de barrio.</p>
-      <p><a href="mailto:equipo@chaira.app">equipo@chaira.app</a> · <a href="privacidad.html">Privacidad</a> · Esta página no usa cookies ni herramientas de seguimiento.</p>
+      <p><a href="mailto:equipo@chaira.app">equipo@chaira.app</a> · <a href="privacidad.html">Privacidad</a> · <a href="terminos.html">Términos de uso</a> · Esta página no usa cookies ni herramientas de seguimiento.</p>
       <p class="creditos">Tipografía Chulapa: Ayuntamiento de Madrid y sus autores, con licencia CC BY 4.0. Lato: Łukasz Dziedzic, con licencia SIL OFL. Fotos: Pexels.</p>
     </div>
   </footer>
